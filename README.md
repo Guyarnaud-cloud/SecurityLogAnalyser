@@ -83,8 +83,10 @@ python -m unittest discover -s tests -v
 
 ## Author
 
-Add your name here.
+NDUWIMANA GUY ARNAUD
+NKURUNZIZA FLEURY
+CHRIS ALBAN
 
 ## Date
 
-Add your submission date here.
+16/12/2026
