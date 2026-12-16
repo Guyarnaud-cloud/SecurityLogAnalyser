@@ -1,0 +1,21 @@
+# Local credentials and generated/private data
+storage/users.json
+storage/audit.log
+storage/last_analysis.json
+
+# Generated reports (keep reports/.gitkeep)
+reports/*.csv
+reports/*.json
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

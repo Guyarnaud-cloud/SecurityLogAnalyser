@@ -1,0 +1,3 @@
+"""Application configuration values."""
+SUSPICIOUS_FAILURE_THRESHOLD = 5
+PASSWORD_ITERATIONS = 310_000
